@@ -34,7 +34,6 @@ app.post('/api/v1/cadastro', async (req, res) => {
                 endereco,
                 cpf,
                 email,
-                senha,
                 hash,
                 criadoEm: new Date()
             });
